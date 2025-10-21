@@ -1,0 +1,70 @@
+.csv-uploader-container {
+  padding: 40px;
+  border: 2px dashed #666;
+  text-align: center;
+  margin: 20px;
+}
+
+.employees-list {
+  margin-top: 30px;
+}
+
+.csv-uploader-table {
+  border: 1px solid #000;
+  border-collapse: collapse;
+  margin-top: 20px;
+
+  td,
+  th {
+    padding: 5px;
+    border: 1px solid #000;
+  }
+}
+
+.csv-uploader-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(120px, 1fr));
+  gap: 0;
+  margin-top: 20px;
+  border: 1px solid #000;
+}
+
+.csv-uploader-grid .grid-cell {
+  padding: 8px;
+  border-right: 1px solid #000;
+  border-bottom: 1px solid #000;
+}
+
+.csv-uploader-grid .grid-cell:nth-child(4n) {
+  border-right: none;
+}
+
+.csv-uploader-grid .grid-header {
+  font-weight: 600;
+  background: #f3f3f3;
+}
+.csv-loader {
+  margin-top: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #333;
+}
+
+.csv-loader .spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid #cfcfcf;
+  border-top-color: #333;
+  border-radius: 50%;
+  animation: csv-spin 0.8s linear infinite;
+}
+
+@keyframes csv-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
